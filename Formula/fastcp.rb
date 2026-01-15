@@ -1,8 +1,6 @@
 class Fastcp < Formula
   desc "Fast cp-like utility with CoW fast paths"
   homepage "https://github.com/prateek/fastcp"
-  url "https://github.com/prateek/fastcp/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "REPLACE_WITH_RELEASE_TARBALL_SHA256"
   license "MIT"
 
   head "https://github.com/prateek/fastcp.git", branch: "main"
