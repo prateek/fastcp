@@ -1,0 +1,19 @@
+[package]
+name = "fastcp"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Fast cp-like utility with CoW fast paths"
+readme = "README.md"
+repository = "https://github.com/prateek/fastcp"
+homepage = "https://github.com/prateek/fastcp"
+
+[profile.release]
+codegen-units = 1
+lto = true
+panic = "abort"
+strip = true
+
+[dev-dependencies]
+filetime = "0.2"
+tempfile = "3"
